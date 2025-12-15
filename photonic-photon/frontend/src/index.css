@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-slate-50 text-slate-900;
+}
+
+/* Custom enhancements if needed */
+.card {
+    @apply bg-white rounded-lg shadow-sm border border-slate-200 p-6;
+}
